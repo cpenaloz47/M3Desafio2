@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ejercicios Clase 2 Modulo 3</title>
+  <link rel="stylesheet" href="assets/css/estilos.css" />
+</head>
+<body>
+  <!-- Barra superior (solo mobile) -->
+  <header class="topbar">
+    <div class="brand" style="margin:0; background: transparent; border: none; box-shadow: none;">
+      <div class="logo" aria-hidden="true"></div>
+      <div>
+        <div class="title">Ejercicios</div>
+        <div class="subtitle">Clase 2 Modulo 3</div>
+      </div>
+    </div>
+
+    <label for="nav-toggle" class="burger" aria-label="Abrir menú">
+      <span></span>
+    </label>
+  </header>
+  <input type="checkbox" id="nav-toggle" />
+  <nav class="mobile-nav" aria-label="Navegación móvil">
+    <a href="#ej1">Imagen</a>
+    <a href="#ej2">Stickers</a>
+    <a href="#ej3">Password</a>
+  </nav>
+
+  <div class="app">
+    <!-- Menú lateral (desktop) -->
+    <aside aria-label="Menú lateral">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="title">Ejercicios</div>
+          <div class="subtitle">Clase 2 Modulo 3</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#ej1"><span class="dot"></span> Imagen</a>
+        <a href="#ej2"><span class="dot"></span> Stickers</a>
+        <a href="#ej3"><span class="dot"></span> Password</a>
+      </nav>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main>
+        <section id="ej1" class="card" aria-labelledby="h-ej1">
+            <h2 id="h-ej1">Ejercicio 1 <span class="tag">#ej1</span></h2>
+            <p>Haz click sobre la imagen para activar o desactivar un borde rojo.</p>
+
+            <div class="img-container">
+                <img id="img-ej1" src="assets/img/4f.png" alt="Los 4 Fantasticos">
+            </div>
+        </section>
+
+      <section id="ej2" class="card" aria-labelledby="h-ej2">
+        <h2 id="h-ej2">Ejercicio 2 <span class="tag">#ej2</span></h2>
+        <p>Ingresa cantidades en cada tarjeta y presiona “Sumar cantidades”. Puede llevar hasta 10 stickers en Total</p>
+
+        <div class="cards-qty">
+            <div class="qty-card">
+            <img src="assets/img/1.jpg" alt="Hombre Elastico">
+            <input type="number" min="0" step="1" value="0" class="qty-input" aria-label="Cantidad producto 1">
+            </div>
+
+            <div class="qty-card">
+            <img src="assets/img/2.jpg" alt="Hombre de Roca">
+            <input type="number" min="0" step="1" value="0" class="qty-input" aria-label="Cantidad producto 2">
+            </div>
+
+            <div class="qty-card">
+            <img src="assets/img/3.jpg" alt="Mujer Imvisible">
+            <input type="number" min="0" step="1" value="0" class="qty-input" aria-label="Cantidad producto 3">
+            </div>
+        </div>
+
+        <div class="sum-row">
+            <button id="btn-sumar" class="btn">Sumar cantidades</button>
+            <div class="sum-text"><span id="suma-val">llevas 0 stickers</span></div>
+        </div>
+    </section>
+
+
+    <section id="ej3" class="card" aria-labelledby="h-ej3">
+        <h2 id="h-ej3">Ejercicio 3 <span class="tag">#ej3</span></h2>
+        <p>Ingresa Password para validacion</p>
+        <p class="tit-pass">Ingresa Password</p>
+
+        <div class="combo-row">
+            <select class="combo">
+            <option value="">-</option>
+            <option>0</option><option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option><option>7</option>
+            <option>8</option><option>9</option>
+            </select>
+
+            <select class="combo">
+            <option value="">-</option>
+            <option>0</option><option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option><option>7</option>
+            <option>8</option><option>9</option>
+            </select>
+
+            <select class="combo">
+            <option value="">-</option>
+            <option>0</option><option>1</option><option>2</option><option>3</option>
+            <option>4</option><option>5</option><option>6</option><option>7</option>
+            <option>8</option><option>9</option>
+            </select>
+        </div>
+
+        <div class="verify-row">
+            <button id="btn-verificar" class="btn">Verificar</button>
+            <div class="verify-text"><span id="verify-result">Sin verificar</span></div>
+        </div>
+
+    </section>
+
+      <footer class="card" role="contentinfo">
+        <p>© <span id="year"></span> Página de ejercicios</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="assets/js/index.js"></script>
+
+</body>
+</html>
